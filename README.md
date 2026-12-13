@@ -10,10 +10,10 @@
 Disciline adalah aplikasi Sistem Informasi Pelanggaran Siswa (SIPS) yang bertujuan untuk mencatat, mengelola, dan melaporkan pelanggaran yang dilakukan siswa di lingkungan sekolah.
 
 - **Version :** v1.0.0
-- **Developer :** Rumah Kodingku
-- **Released On :** July 04, 2024
+- **Developer :** Yusron Sholeh
+- **Released On :** DES 13, 2026
 - **Status :** Stable Release
-- **Contact :** [rumahkodingku45@gmail.com](mailto:rumahkodingku45@gmail.com)
+- **Contact :** [yusron.sholeh12@gmail.com](mailto:yusron.sholeh12@gmail.com)
 
 ## Contents
 
@@ -27,13 +27,8 @@ Disciline adalah aplikasi Sistem Informasi Pelanggaran Siswa (SIPS) yang bertuju
 8. [Running the App](#running-the-app)
 9. [API Endpoints](#api-endpoints)
    - [Users API](#users-api)
-   - [Agama API](#agama-api)
+  
    - [Tipe Pelanggaran API](#tipe-pelanggaran-api)
-   - [Status API](#status-api)
-   - [Jabatan API](#jabatan-api)
-   - [Golongan API](#golongan-api)
-   - [Pendidikan API](#pendidikan-api)
-   - [Jurusan API](#jurusan-api)
    - [Guru API](#guru-api)
    - [Kelas API](#kelas-api)
    - [Siswa API](#siswa-api)
@@ -69,7 +64,7 @@ Disciline adalah aplikasi Sistem Informasi Pelanggaran Siswa (SIPS) yang bertuju
 
 ```bash
 # Navigate to project repository
-$ cd disciline_backend
+$ cd rekam-perilaku-siswa-BE
 
 # Install all dependencies
 $ npm install
@@ -115,43 +110,6 @@ NoteMatic/
 |   |   |   |-- kelas.module.ts
 |   |   |   |-- kelas.service.ts
 |   |   |   |-- kelas.validation.ts
-|   |   |-- master/                                 	# Master API application
-|   |   |   |-- agama/					# Agama API
-|   |   |   |	|-- dto/				# Data transfer object (dto)
-|   |   |   |	|-- entities/				# Entity tabel
-|   |   |   |	|-- agama.controller.ts
-|   |   |   |	|-- agama.module.ts
-|   |   |   |	|-- agama.validation.ts
-|   |   |   |-- golongan/				# Golongan API
-|   |   |   |	|-- dto/				# Data transfer object (dto)
-|   |   |   |	|-- entities/				# Entity tabel
-|   |   |   |	|-- golongan.controller.ts
-|   |   |   |	|-- golongan.module.ts
-|   |   |   |	|-- golongan.validation.ts
-|   |   |   |-- jabatan/				# Jabatan API
-|   |   |   |	|-- dto/				# Data transfer object (dto)
-|   |   |   |	|-- entities/				# Entity tabel
-|   |   |   |	|-- jabatan.controller.ts
-|   |   |   |	|-- jabatan.module.ts
-|   |   |   |	|-- jabatan.validation.ts
-|   |   |   |-- jurusan/				# Jurusan API
-|   |   |   |	|-- dto/				# Data transfer object (dto)
-|   |   |   |	|-- entities/				# Entity tabel
-|   |   |   |	|-- jurusan.controller.ts
-|   |   |   |	|-- jurusan.module.ts
-|   |   |   |	|-- jurusan.validation.ts
-|   |   |   |-- pendidikan/				# Pendidikan API
-|   |   |   |	|-- dto/				# Data transfer object (dto)
-|   |   |   |	|-- entities/				# Entity tabel
-|   |   |   |	|-- pendidikan.controller.ts
-|   |   |   |	|-- pendidikan.module.ts
-|   |   |   |	|-- pendidikan.validation.ts
-|   |   |   |-- status/					# Status API
-|   |   |   |	|-- dto/				# Data transfer object (dto)
-|   |   |   |	|-- entities/				# Entity tabel
-|   |   |   |	|-- status.controller.ts
-|   |   |   |	|-- status.module.ts
-|   |   |   |	|-- status.validation.ts
 |   |   |   |-- tipe-pelanggaran/			# Tipe Pelanggaran API
 |   |   |   |	|-- dto/				# Data transfer object (dto)
 |   |   |   |	|-- entities/				# Entity tabel
@@ -230,75 +188,16 @@ $ npm run start:prod
 |     Update password      | /api/users/update-password |  PUT   | Bearer Token  |
 |      Sign out user       |     /api/users/signout     | DELETE | Bearer Token  |
 
-### Agama API
-
-|       Summary        |          Endpoint           | Method | Authorization |
-| :------------------: | :-------------------------: | :----: | :-----------: |
-|     Create Agama     |      /api/master/agama      |  POST  | Bearer Token  |
-|  Get All Data Agama  |      /api/master/agama      |  GET   | Bearer Token  |
-| Get Data Agama By ID | /api/master/agama/{agamaId} |  GET   | Bearer Token  |
-|     Update Agama     | /api/master/agama/{agamaId} |  PUT   | Bearer Token  |
-|     Delete Agama     | /api/master/agama/{agamaId} | DELETE | Bearer Token  |
-
 ### Tipe Pelanggaran API
 
 |             Summary             |                     Endpoint                     | Method | Authorization |
 | :-----------------------------: | :----------------------------------------------: | :----: | :-----------: |
-|     Create Tipe Pelanggaran     |           /api/master/tipe-pelanggaran           |  POST  | Bearer Token  |
-|  Get All Data Tipe Pelanggaran  |           /api/master/tipe-pelanggaran           |  GET   | Bearer Token  |
-| Get Data Tipe Pelanggaran By ID | /api/master/tipe-pelanggaran/{tipePelanggaranId} |  GET   | Bearer Token  |
-|     Update Tipe Pelanggaran     | /api/master/tipe-pelanggaran/{tipePelanggaranId} |  PUT   | Bearer Token  |
-|     Delete Tipe Pelanggaran     | /api/master/tipe-pelanggaran/{tipePelanggaranId} | DELETE | Bearer Token  |
+|     Create Tipe Pelanggaran     |           /api/tipe-pelanggaran           |  POST  | Bearer Token  |
+|  Get All Data Tipe Pelanggaran  |           /api/tipe-pelanggaran           |  GET   | Bearer Token  |
+| Get Data Tipe Pelanggaran By ID | /api/tipe-pelanggaran/{tipePelanggaranId} |  GET   | Bearer Token  |
+|     Update Tipe Pelanggaran     | /api/tipe-pelanggaran/{tipePelanggaranId} |  PUT   | Bearer Token  |
+|     Delete Tipe Pelanggaran     | /api/tipe-pelanggaran/{tipePelanggaranId} | DELETE | Bearer Token  |
 
-### Status API
-
-|        Summary        |           Endpoint            | Method | Authorization |
-| :-------------------: | :---------------------------: | :----: | :-----------: |
-|     Create Status     |      /api/master/status       |  POST  | Bearer Token  |
-|  Get All Data Status  |      /api/master/status       |  GET   | Bearer Token  |
-| Get Data Status By ID | /api/master/status/{statusId} |  GET   | Bearer Token  |
-|     Update Status     | /api/master/status/{statusId} |  PUT   | Bearer Token  |
-|     Delete Status     | /api/master/status/{statusId} | DELETE | Bearer Token  |
-
-### Jabatan API
-
-|        Summary         |            Endpoint             | Method | Authorization |
-| :--------------------: | :-----------------------------: | :----: | :-----------: |
-|     Create Jabatan     |       /api/master/jabatan       |  POST  | Bearer Token  |
-|  Get All Data Jabatan  |       /api/master/jabatan       |  GET   | Bearer Token  |
-| Get Data Jabatan By ID | /api/master/jabatan/{jabatanId} |  GET   | Bearer Token  |
-|     Update Jabatan     | /api/master/jabatan/{jabatanId} |  PUT   | Bearer Token  |
-|     Delete Jabatan     | /api/master/jabatan/{jabatanId} | DELETE | Bearer Token  |
-
-### Golongan API
-
-|         Summary         |             Endpoint              | Method | Authorization |
-| :---------------------: | :-------------------------------: | :----: | :-----------: |
-|     Create Golongan     |       /api/master/golongan        |  POST  | Bearer Token  |
-|  Get All Data Golongan  |       /api/master/golongan        |  GET   | Bearer Token  |
-| Get Data Golongan By ID | /api/master/golongan/{golonganId} |  GET   | Bearer Token  |
-|     Update Golongan     | /api/master/golongan/{golonganId} |  PUT   | Bearer Token  |
-|     Delete Golongan     | /api/master/golongan/{golonganId} | DELETE | Bearer Token  |
-
-### Pendidikan API
-
-|          Summary          |               Endpoint                | Method | Authorization |
-| :-----------------------: | :-----------------------------------: | :----: | :-----------: |
-|     Create Pendidikan     |        /api/master/pendidikan         |  POST  | Bearer Token  |
-|  Get All Data Pendidikan  |        /api/master/pendidikan         |  GET   | Bearer Token  |
-| Get Data Pendidikan By ID | /api/master/pendidikan/{pendidikanId} |  GET   | Bearer Token  |
-|     Update Pendidikan     | /api/master/pendidikan/{pendidikanId} |  PUT   | Bearer Token  |
-|     Delete Pendidikan     | /api/master/pendidikan/{pendidikanId} | DELETE | Bearer Token  |
-
-### Jurusan API
-
-|        Summary         |            Endpoint             | Method | Authorization |
-| :--------------------: | :-----------------------------: | :----: | :-----------: |
-|     Create Jurusan     |       /api/master/jurusan       |  POST  | Bearer Token  |
-|  Get All Data Jurusan  |       /api/master/jurusan       |  GET   | Bearer Token  |
-| Get Data Jurusan By ID | /api/master/jurusan/{jurusanId} |  GET   | Bearer Token  |
-|     Update Jurusan     | /api/master/jurusan/{jurusanId} |  PUT   | Bearer Token  |
-|     Delete Jurusan     | /api/master/jurusan/{jurusanId} | DELETE | Bearer Token  |
 
 ### Guru API
 
